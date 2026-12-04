@@ -1,0 +1,28 @@
+# PostgreSQL para la persistencia ETL de Cibertriaje.
+# Uso: copiar .env.example a .env, luego `docker compose up -d`.
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: cibertriaje-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-cibertriaje}
+      POSTGRES_USER: ${PGUSER:-cibertriaje}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Definir PGPASSWORD en .env}
+    ports:
+      - "127.0.0.1:${PGPORT:-5434}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-cibertriaje} -d ${PGDATABASE:-cibertriaje}"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+# El dashboard de triaje NO está en este archivo: vive en
+# docker-compose.dashboard.yml (servicio único, sin postgres ni
+# PGPASSWORD). Un servicio con perfil en el mismo archivo igualmente
+# arrastraba postgres y exigía .env — la separación en dos archivos es
+# la corrección: `docker compose up -d` sigue siendo solo postgres.
+volumes:
+  pgdata:

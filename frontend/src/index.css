@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-brand: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-subtitle: "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #020714;
+    color: #e2e8f0;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    letter-spacing: 0.005em;
+    background-color: #020714;
+  }
+}
+
+.font-brand {
+  font-family: var(--font-brand);
+}
+
+.font-subtitle {
+  font-family: var(--font-subtitle);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.cyber-card {
+  background: linear-gradient(180deg, rgba(8, 19, 40, 0.88) 0%, rgba(4, 11, 25, 0.94) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  box-shadow:
+    0 14px 36px -14px rgba(1, 6, 20, 0.9),
+    0 0 24px -16px rgba(34, 211, 238, 0.25),
+    inset 0 1px 0 rgba(125, 211, 252, 0.09);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

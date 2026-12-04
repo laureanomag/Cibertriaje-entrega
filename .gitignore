@@ -1,0 +1,34 @@
+﻿# Entornos y configuracion local
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+!deploy/.env.oci.example
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Jupyter y configuracion local
+.vscode/
+*.log
+
+# Datos privados o pesados
+data/*
+!data/README.md
+
+# Modelos y artefactos generados
+models/*
+!models/README.md
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Dependencias de Node (se instalan con npm ci)
+node_modules/
