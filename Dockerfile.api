@@ -1,0 +1,36 @@
+# API HTTP de Cibertriaje (FastAPI) — Plan técnico v3.
+# Uso: docker compose -f docker-compose.yml -f docker-compose.api.yml up -d --build
+#
+# La imagen NO copia web/: el directorio se crea vacío y el build de la
+# interfaz se monta por volumen (./web:/app/web:ro) cuando exista (B2).
+# inferencia resuelve los artefactos del modelo en <RAIZ_APP>/models/
+# baseline_v3 — mismo layout src/+models/ hermanos que el repositorio (B1).
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app/src \
+    CIBERTRIAJE_DOCKER=1
+
+WORKDIR /app
+
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt && \
+    useradd --create-home --uid 1001 triaje && \
+    mkdir -p /app/web && chown triaje:triaje /app/web
+
+COPY --chown=triaje:triaje src/ ./src/
+# Artefactos aprobados del clasificador (baseline_v3, modelo operativo).
+COPY --chown=triaje:triaje models/baseline_v3/ ./models/baseline_v3/
+
+USER triaje
+
+EXPOSE 8000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/salud', timeout=3)" || exit 1
+
+# Uvicorn recibe el objeto app; dentro del contenedor el bind interno
+# es siempre 0.0.0.0:8000 (C2). API_BIND/API_PORT solo controlan la
+# publicación en el host y el guard de seguridad (DEMO_TOKEN).
+CMD ["python", "-m", "api_app"]

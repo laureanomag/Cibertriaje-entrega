@@ -1,0 +1,8 @@
+# Caddy — único punto de entrada público (R7).
+# DOMAIN se define en deploy/.env (p. ej. tu-subdominio.duckdns.org).
+# Let's Encrypt por HTTP-01/TLS-ALPN: puertos 80 y 443 abiertos en la
+# lista de seguridad de OCI. Sin módulos extra.
+
+{$DOMAIN} {
+	reverse_proxy api:8000
+}

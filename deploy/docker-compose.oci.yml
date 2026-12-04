@@ -1,0 +1,96 @@
+# Despliegue OCI Always Free — Cibertriaje (PREPARADO, NO DESPLEGADO).
+#
+# Arquitectura: Internet ──443──► Caddy ──8000──► api ──► postgres
+# Única publicación al host: 80/443 (Caddy). La API y PostgreSQL no
+# publican puertos — solo la red interna de Compose los conecta.
+#
+# Uso previsto (en la VM OCI, con deploy/.env completo):
+#   docker compose -f deploy/docker-compose.oci.yml up -d --build
+#
+# La base es una COPIA de cibertriaje_demo (pg_dump/pg_restore
+# autorizado) — nunca la base de desarrollo `cibertriaje`.
+
+name: cibertriaje-prod
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: cibertriaje-prod-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${PGDATABASE:?Definir PGDATABASE=cibertriaje_demo en deploy/.env}
+      POSTGRES_USER: ${PGUSER:?Definir PGUSER en deploy/.env}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Definir PGPASSWORD en deploy/.env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - interna
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-cibertriaje} -d ${PGDATABASE:-cibertriaje_demo}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # SIN ports: solo la red interna lo alcanza (R7).
+
+  api:
+    build:
+      context: ..
+      dockerfile: Dockerfile.api
+    image: cibertriaje-api
+    container_name: cibertriaje-prod-api
+    restart: unless-stopped
+    environment:
+      PGHOST: postgres
+      PGPORT: "5432"
+      PGDATABASE: ${PGDATABASE}
+      PGUSER: ${PGUSER}
+      PGPASSWORD: ${PGPASSWORD}
+      # Producción: token obligatorio y bind interno forzados por el
+      # guard de arranque (api_app.verificar_seguridad, R6).
+      CIBERTRIAJE_ENV: produccion
+      API_BIND: 127.0.0.1
+      API_PORT: "8000"
+      DEMO_TOKEN: ${DEMO_TOKEN:?Definir DEMO_TOKEN aleatorio en deploy/.env}
+      CIBERTRIAJE_CORS_ORIGINS: ${CIBERTRIAJE_CORS_ORIGINS:?Definir el origen HTTPS en deploy/.env}
+      # I-2: confiar X-Forwarded-For SOLO de la subred interna donde
+      # vive Caddy — los clientes externos no pueden forjar su IP.
+      FORWARDED_ALLOW_IPS: ${DOCKER_SUBNET:-172.30.0.0/24}
+    volumes:
+      - ../web:/app/web:ro
+    networks:
+      - interna
+    depends_on:
+      postgres:
+        condition: service_healthy
+    # SIN ports: solo Caddy lo alcanza por la red interna (R7).
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: cibertriaje-prod-caddy
+    restart: unless-stopped
+    environment:
+      # B1: DOMAIN viaja explícitamente al contenedor; obligatoria.
+      DOMAIN: ${DOMAIN:?Definir DOMAIN en deploy/.env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data      # certificados persisten entre reinicios
+      - caddy_config:/config
+    networks:
+      - interna
+    depends_on:
+      - api
+
+# Subred fija: permite fijar FORWARDED_ALLOW_IPS en la API (I-2).
+networks:
+  interna:
+    ipam:
+      config:
+        - subnet: ${DOCKER_SUBNET:-172.30.0.0/24}
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="528.401344pt" height="315.840375pt" viewBox="0 0 528.401344 315.840375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T09:37:02.914890</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 315.840375 
+L 528.401344 315.840375 
+L 528.401344 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.726562 266.734125 
+L 336.462562 266.734125 
+L 336.462562 22.798125 
+L 54.726562 22.798125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.726562 104.110125 
+L 195.594562 104.110125 
+L 195.594562 22.798125 
+L 54.726562 22.798125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #dcebdd; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 195.594562 104.110125 
+L 336.462562 104.110125 
+L 336.462562 22.798125 
+L 195.594562 22.798125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #f6e7b8; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.726562 185.422125 
+L 195.594562 185.422125 
+L 195.594562 104.110125 
+L 54.726562 104.110125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #f6e7b8; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 195.594562 185.422125 
+L 336.462562 185.422125 
+L 336.462562 104.110125 
+L 195.594562 104.110125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #f2c49b; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 54.726562 266.734125 
+L 195.594562 266.734125 
+L 195.594562 185.422125 
+L 54.726562 185.422125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #f2c49b; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 195.594562 266.734125 
+L 336.462562 266.734125 
+L 336.462562 185.422125 
+L 195.594562 185.422125 
+z
+" clip-path="url(#pc7c628a888)" style="fill: #e39a9a; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(107.069156 278.833539)">Normal</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(79.675406 291.236273)">(no está en curso)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(256.194969 278.833539)">Alta</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(225.652781 290.836273)">(sigue en curso)</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="195.594562" y="306.238031" transform="rotate(-0 195.594562 306.238031)">Urgencia</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e2a35" x="51.226562" y="67.253344" transform="rotate(-0 51.226562 67.253344)">Bajo</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e2a35" x="51.226562" y="148.565344" transform="rotate(-0 51.226562 148.565344)">Medio</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_5"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1e2a35" x="51.226562" y="229.877344" transform="rotate(-0 51.226562 229.877344)">Alto</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="14.797656" y="144.766125" transform="rotate(-90 14.797656 144.766125)">Impacto</text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="125.160562" y="66.571781" transform="rotate(-0 125.160562 66.571781)">Baja</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="266.028562" y="66.571781" transform="rotate(-0 266.028562 66.571781)">Media</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="125.160562" y="147.883781" transform="rotate(-0 125.160562 147.883781)">Media</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="266.028562" y="147.883781" transform="rotate(-0 266.028562 147.883781)">Alta</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="125.160562" y="229.195781" transform="rotate(-0 125.160562 229.195781)">Alta</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2a35" x="266.028562" y="229.435781" transform="rotate(-0 266.028562 229.435781)">Crítica</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="195.594562" y="16.798125" transform="rotate(-0 195.594562 16.798125)">Matriz de prioridad de atención</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <g id="patch_9">
+    <path d="M 361.230562 219.517066 
+L 521.201344 219.517066 
+Q 526.601344 219.517066 526.601344 214.117066 
+L 526.601344 72.247184 
+Q 526.601344 66.847184 521.201344 66.847184 
+L 361.230562 66.847184 
+Q 355.830562 66.847184 355.830562 72.247184 
+L 355.830562 214.117066 
+Q 355.830562 219.517066 361.230562 219.517066 
+z
+" style="fill: #f5f7f9; stroke: #c9d1d8; stroke-linejoin: miter"/>
+   </g>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 80.346656)">Impacto = afectación + exposición</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 91.148414)"/>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 102.310875)">• Afectación: servicio afectado</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 113.113336)">   o datos/dinero comprometidos</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 124.275797)">• Exposición: activo crítico</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 135.438258)">   o alcance de toda la organización</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 146.240016)"/>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 157.042477)">Ninguna → Bajo · una → Medio</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 167.844937)">ambas → Alto</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 178.646695)"/>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 189.449156)">Con datos «desconocidos» se</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 200.251617)">informa el rango entre la menor</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1e2a35" transform="translate(361.230562 211.054078)">y la mayor prioridad posibles.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc7c628a888">
+   <rect x="54.726562" y="22.798125" width="281.736" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

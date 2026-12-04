@@ -1,0 +1,37 @@
+# Dashboard de triaje Cibertriaje (Streamlit).
+# Uso: docker compose -f docker-compose.dashboard.yml up --build
+# La app necesita streamlit + las dependencias de lectura de la base ETL
+# (sqlalchemy para persistencia_etl; numpy/sklearn vía similitud_textual,
+# que persistencia_etl importa, y sklearn para inferencia del
+# clasificador baseline_v3). El contexto de build excluye datos, cachés
+# y secretos (.dockerignore); data/ se monta o se genera vía ETL, y
+# models/ solo incluye los artefactos aprobados de baseline_v3.
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+RUN pip install --no-cache-dir \
+        "streamlit==1.67.0" \
+        "SQLAlchemy==2.0.44" \
+        "numpy==2.5.4" \
+        "scikit-learn==1.9.1" && \
+    useradd --create-home --uid 1001 triaje
+
+COPY --chown=triaje:triaje src/ ./src/
+COPY --chown=triaje:triaje app/ ./app/
+# Artefactos aprobados del clasificador (baseline_v3, modelo operativo):
+# inferencia los resuelve en <RAIZ_APP>/models/baseline_v3.
+COPY --chown=triaje:triaje models/baseline_v3/ ./models/baseline_v3/
+
+USER triaje
+
+EXPOSE 8501
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=3)" || exit 1
+
+CMD ["streamlit", "run", "app/streamlit_app.py", \
+     "--server.address=0.0.0.0", "--server.port=8501"]
