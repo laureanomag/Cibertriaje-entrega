@@ -15,9 +15,10 @@ Ejecución controlada (único modo permitido):
     python -m api_app
 Lee ``API_BIND`` (default ``127.0.0.1``) y ``API_PORT`` para el bind;
 dentro de Docker (``CIBERTRIAJE_DOCKER=1``) el bind interno es siempre
-``0.0.0.0`` y ``API_BIND`` describe la publicación del host. Fuera de
-loopback exige ``DEMO_TOKEN`` o no arranca. ``CIBERTRIAJE_ENV``
-=``produccion`` endurece el arranque (R6/R7, ver ``verificar_seguridad``).
+``0.0.0.0:8000`` y ``API_BIND``/``API_PORT`` describen solo la
+publicación del host. Fuera de loopback exige ``DEMO_TOKEN`` o no
+arranca. ``CIBERTRIAJE_ENV`` =``produccion`` endurece el arranque
+(R6/R7, ver ``verificar_seguridad``).
 """
 
 from __future__ import annotations
@@ -617,7 +618,7 @@ def main() -> None:
     en_docker = os.environ.get("CIBERTRIAJE_DOCKER") == "1"
     host = "0.0.0.0" if en_docker \
         else os.environ.get("API_BIND", "127.0.0.1")
-    port = int(os.environ.get("API_PORT", "8000"))
+    port = 8000 if en_docker else int(os.environ.get("API_PORT", "8000"))
     # I-2: X-Forwarded-For solo desde proxies confiables (subred de
     # Caddy en producción; loopback en el resto). Nunca "*".
     fwd = os.environ.get("FORWARDED_ALLOW_IPS", "127.0.0.1")
