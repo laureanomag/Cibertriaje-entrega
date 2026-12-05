@@ -1,7 +1,7 @@
 # 01 · Fuentes y datasets: auditoría de solo lectura
 
 **Fecha de ejecución:** 2026-10-25.
-**Notebook:** `notebooks/02_auditoria_fuentes.ipynb`, ejecutado completo, sin errores.
+**Notebook:** `notebooks/01_eda/02_auditoria_fuentes.ipynb`, ejecutado completo, sin errores.
 **Revisiones y SHA-256 de los archivos:** ver `data/README.md`.
 
 **Marcas:**
