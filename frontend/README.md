@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Interfaz web de Cibertriaje
 
-# Run and deploy your AI Studio app
+Código fuente de la interfaz de Cibertriaje, escrita en React y TypeScript y construida con Vite y Tailwind CSS.
 
-This contains everything you need to run your app locally.
+La versión compilada está en `web/`, en la raíz del repositorio, y la sirve la propia API. Para usar el sistema no hace falta compilar la interfaz: alcanza con seguir `MANUAL_INSTALACION.md`.
 
-View your app in AI Studio: https://ai.studio/apps/28c23581-4e84-4108-ac49-4817574fa4e2
+## Requisitos
 
-## Run Locally
+- Node.js 20.19 o posterior (o 22.12 o posterior)
 
-**Prerequisites:**  Node.js
+## Comandos
 
+```bash
+npm ci          # instala las dependencias exactas del package-lock.json
+npm run dev     # servidor de desarrollo en http://localhost:3000
+npm test        # pruebas automáticas (tests/run.cjs)
+npm run lint    # verificación de tipos con TypeScript
+npm run build   # compila la interfaz en dist/
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Para actualizar la interfaz que sirve la API, se copia el contenido de `dist/` en `web/`.
+
+## Configuración
+
+La interfaz lee estas variables de entorno opcionales al compilar:
+
+| Variable | Uso | Valor por defecto |
+| --- | --- | --- |
+| `VITE_API_BASE_URL` | Dirección base de la API | El mismo origen que sirve la interfaz |
+| `VITE_ENDPOINT_REPORTES` | Ruta para registrar un reporte | `/reportes` |
+| `VITE_ENDPOINT_LOTE_JSON` | Ruta para la carga múltiple en JSON | `/reportes/lote` |
+| `VITE_ENDPOINT_LOTE_TXT` | Ruta para la carga múltiple en texto | `/reportes/lote` |
+
+## Estructura
+
+```text
+src/
+  components/   Componentes de la interfaz (bandeja, ficha, carga, historial)
+  config/       Opciones de triaje y rutas de la API
+  services/     Comunicación con la API
+  types/        Tipos de datos compartidos
+  utils/        Funciones de formato
+  data/         Datos de demostración
+tests/          Pruebas automáticas
+```
