@@ -1,9 +1,9 @@
-"""Generador de reportes sintéticos en español — ESQUELETO NO EJECUTABLE.
+"""Generador de reportes sintéticos en español.
 
-Estado: preparación técnica pendiente de aprobación (docs/04 §6, G1/G3/G5).
-Nada de este módulo se ejecutó ni generó datos. ``main()`` lanza
-``NotImplementedError`` hasta que Magalí apruebe las decisiones de
-generación y la herramienta (D4, Art. 10 del Reglamento — tutor).
+Define los escenarios, las firmas de hechos, las validaciones y la
+instanciación de los prompts de generación (docs/04 §6, docs/07).
+La redacción de los textos no se hace en este módulo: ``main()`` y
+``redactar_texto()`` lanzan ``NotImplementedError``.
 
 Diseño (docs/04 v3):
 - Escenario = firma de hechos única con vocabulario controlado (§1.1).
@@ -125,61 +125,6 @@ CONJUNTOS_ROLES_POR_CATEGORIA = {
            (("tercero", "ninguno"),)],
 }
 
-# ---------------------------------------------------------------------------
-# Propuestas de implementación G6-2/G6-3/G6-4 (auditoría sobre Firma).
-# Estado: OPCIONES preparadas — las combinaciones semánticas discutidas en
-# la auditoría NO se decidieron; quedan para Magalí. La regla vigente está
-# implementada en Firma.__post_init__ y es la opción (a) de cada ítem.
-# ---------------------------------------------------------------------------
-PROPUESTAS_G6 = {
-    "G6-2": {
-        "tema": "proveedor en categorías distintas de R0",
-        "contexto": "escenarios con actor externo no malicioso que actúa "
-                    "en su rol (aviso E-10, cuarentena E-25): hoy "
-                    "`proveedor·ninguno` solo existe en la tabla R0.",
-        "opciones": {
-            "a (vigente)": "proveedor solo en R0; su acción se registra "
-                           "en `nota`/evidencia, no como rol de la firma",
-            "b": "admitir `proveedor·ninguno` como rol adicional en las "
-                 "categorías donde el texto lo documenta (añadirlo a "
-                 "ROLES_POR_CATEGORIA por categoría, con prueba de "
-                 "combinaciones actualizada)",
-        },
-        "decision": "pendiente — Magalí",
-    },
-    "G6-3": {
-        "tema": "actor indeterminado mezclado con roles determinados",
-        "contexto": "la regla vigente rechaza `indeterminado` junto a "
-                    "roles determinados; la auditoría discute el caso de "
-                    "acción documentada con actor no atribuible junto a "
-                    "un agente sí atribuido.",
-        "opciones": {
-            "a (vigente)": "indeterminado solo en el rol único "
-                           "(indeterminado·indeterminado) y nunca mezclado",
-            "b": "permitir un rol indeterminado adicional cuando un "
-                 "segundo agente tiene acción afirmada pero no "
-                 "atribuible (requiere redefinir «un par por agente»)",
-        },
-        "decision": "pendiente — Magalí",
-    },
-    "G6-4": {
-        "tema": "mecanismo indeterminado con actor determinado fuera de R6",
-        "contexto": "la regla vigente solo admite `actor·indeterminado` "
-                    "(actor ≠ indeterminado) en R6; la tabla R6 ya lista "
-                    "`usuario_interno·indeterminado` y "
-                    "`tercero·indeterminado`.",
-        "opciones": {
-            "a (vigente)": "`·indeterminado` con actor determinado solo "
-                           "en R6 (la naturaleza indeterminada es el "
-                           "rasgo de la categoría)",
-            "b": "admitirlo en otras categorías cuando el actor es "
-                 "atribuible pero el mecanismo no (p. ej., tercero que "
-                 "actúa por vía no determinada)",
-        },
-        "decision": "pendiente — Magalí",
-    },
-}
-
 # usuarios_afectados -> alcance (docs/02 §9.1, L)
 ALCANCE_POR_USUARIOS = {
     "1 persona": "individual", "2-20 personas": "varios",
@@ -256,9 +201,7 @@ ESTADO_POR_CATEGORIA = {
 #   §5.4 ítem 3: «ejecutar una acción inducida por engaño (por ejemplo,
 #     instalar o usar una herramienta)» → R4 con engaño evidenciado
 # Tupla vacía = el texto no documenta ningún pedido a la víctima (caso
-# normal en R2/R5). No se agregaron valores ajenos a §5.4; la decisión
-# sobre granularidad adicional (p. ej., distinguir «aprobar MFA») queda
-# pendiente para Magalí — ver FASE 4 de la bitácora.
+# normal en R2/R5). No se agregaron valores ajenos a §5.4.
 ACCION_SOLICITADA = [
     "revelar datos",            # §5.4 ítem 1 → R4
     "pagar o entregar bienes",  # §5.4 ítem 2 → R3
