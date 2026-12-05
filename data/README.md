@@ -23,7 +23,7 @@ Fecha de descarga: **2026-10-25T02:13:30Z** (UTC).
 
 ## Archivos y SHA-256
 
-Los SHA-256 de Open-MalSec coinciden además con los que declara su propio `MANIFEST.json` (ver `notebooks/02_auditoria_fuentes.ipynb`).
+Los SHA-256 de Open-MalSec coinciden además con los que declara su propio `MANIFEST.json` (ver `notebooks/01_eda/02_auditoria_fuentes.ipynb`).
 
 ### `raw/open-malsec/df0418369096daa255a172f591a32927b1fcfb90/`
 
@@ -88,7 +88,7 @@ done
 sha256sum data/raw/open-malsec/*/* data/raw/vcdb/*/*
 ```
 
-El notebook `notebooks/02_auditoria_fuentes.ipynb` vuelve a verificar todos los SHA-256 antes de analizar los datos.
+El notebook `notebooks/01_eda/02_auditoria_fuentes.ipynb` vuelve a verificar todos los SHA-256 antes de analizar los datos.
 
 ## Condiciones de uso adoptadas en el proyecto
 
