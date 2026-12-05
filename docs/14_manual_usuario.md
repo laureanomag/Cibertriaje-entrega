@@ -1,6 +1,6 @@
 # Cibertriaje — Manual de usuario
 
-> Versión editable y PDF, con índice y numeración: `entrega_tfi/editables/03_Manual_de_Usuario.docx` y `entrega_tfi/pdf/03_Manual_de_Usuario.pdf`. La instalación se explica en `MANUAL_INSTALACION.md`.
+> La versión en PDF de este manual, con índice y numeración, se entrega junto con el informe del TFI. La instalación se explica en `MANUAL_INSTALACION.md`.
 
 ## 1. Antes de empezar
 
