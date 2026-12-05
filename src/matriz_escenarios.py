@@ -1,7 +1,6 @@
 """Matriz de cobertura G3 — escenarios E-01…E-33 de `docs/02` §7.1–7.3.
 
-Datos estructurados que transcriben `docs/04` §2.2 (pendiente de
-aprobación de Magalí). Cada escenario tiene una o más **ramas**: una por
+Datos estructurados que transcriben `docs/04` §2.2. Cada escenario tiene una o más **ramas**: una por
 clasificación posible documentada. Una rama con `representable=False`
 no puede formar parte del reparto de clases (`pendiente`, `excluido_R0`).
 

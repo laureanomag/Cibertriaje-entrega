@@ -4,8 +4,8 @@ Implementa el procedimiento aprobado (D5 + docs/04 §1.1) **sin fijar
 valor**: enumera pares cross-escenario con similitud coseno TF-IDF
 (`char_wb`, 3–5), calcula componentes conexas parametrizadas por `u` y
 censa su composición. **No fusiona datos, no modifica `grupo_particion`,
-no escribe sobre datasets del proyecto** — la fusión real se aplica solo
-después de que Magalí acepte un `u` concreto.
+no escribe sobre datasets del proyecto** — la fusión se aplica en los
+scripts de entrenamiento con el umbral elegido (u = 0,70).
 
 Representante por escenario: la variante 1 (decisión provisional y
 configurable vía parámetro — docs/04 §1.1 exige comparar «textos
