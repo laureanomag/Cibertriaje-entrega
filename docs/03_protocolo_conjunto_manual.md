@@ -1,6 +1,6 @@
 # 03 · Protocolo del conjunto manual de evaluación en español — **RETIRADO**
 
-> **Estado: RETIRADO el 28/11/2026 por autorización expresa de Magalí.**
+> **Estado: RETIRADO el 28/11/2026 por autorización expresa de la autora.**
 > El protocolo del conjunto manual de 230 casos deja de ser un requisito
 > metodológico activo de Cibertriaje. Quedan retiradas todas sus dependencias:
 > los estratos de 180 casos principales, 30 casos límite y 20 fuera de alcance;
@@ -12,8 +12,8 @@
 >
 > **Ninguna parte de este documento constituye un requisito vigente.**
 > El contenido se conserva íntegro únicamente como antecedente histórico y
-> trazabilidad de la decisión (ver `docs/bitacora_desarrollo.md`, entrada
-> 2026-11-28). No se creó nunca ningún archivo ni ningún caso de este conjunto.
+> trazabilidad de la decisión (registrada en la bitácora interna de desarrollo,
+> no publicada, entrada 2026-11-28). No se creó nunca ningún archivo ni ningún caso de este conjunto.
 >
 > La evaluación del prototipo vuelve a regirse exclusivamente por el
 > anteproyecto aprobado: **evaluación diferenciada del desempeño sobre datos

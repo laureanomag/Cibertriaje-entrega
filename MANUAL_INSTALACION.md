@@ -55,7 +55,7 @@ cd Cibertriaje-entrega
 Copiá el contenido del paquete de artefactos en la raíz del repositorio, de modo que queden estas rutas:
 
 ```
-Cibertriaje/
+Cibertriaje-entrega/
 ├── models/baseline_v3/     (obligatorio)
 └── data/lotes/             (evidencia del dataset)
 ```

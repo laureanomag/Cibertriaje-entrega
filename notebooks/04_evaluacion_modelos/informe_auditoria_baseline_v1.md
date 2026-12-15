@@ -250,7 +250,7 @@ las que el informe anterior citaba mal se corrigen expresamente:
 
 1. **u=0,70 depende de inspección manual** de 12 pares — razonable
    pero no exhaustiva por debajo de 0,60; umbrales menores fusionan
-   arquetipos, no paráfrasis. Si Magalí prefiere minimizar falsas
+   arquetipos, no paráfrasis. Si la autora prefiere minimizar falsas
    fusiones: u=0,75–0,80 con costo = fuga residual de 3 pares.
 2. **Representante = variante 1** (provisional): un representante por
    promedio/max entre variantes podría mover similitudes marginales.
@@ -277,8 +277,8 @@ las que el informe anterior citaba mal se corrigen expresamente:
 | D3 | TF-IDF char_wb 3–5 | Cavnar & Trenkle 1994; D5 aprobado | mismo vectorizador en toda la cadena | Mantener | **Resuelta** |
 | D4 | Calibración sigmoid (Platt) | Platt 1999; Lin 2007; Niculescu-Mizil & Caruana 2005 | Brier OOF 0,116 vs 0,339 sin calibrar | **Ratificada** por el criterio fijo | **Resuelta** |
 | D5 | τ\* = 0,7807 (estadístico de orden) | El-Yaniv & Wiener 2010 | IC95 [0,754;0,826], cob. val 0,801 | Aceptar valor revisado | **Pendiente** (autorización) |
-| D6 | c\* = 0,80 | — **sin fuente** | cob. efectiva ~0,80 estable | Decisión operativa | **Pendiente** (Magalí) |
-| D7 | u de fusión E2 | Sin umbral universal (Broder 1997; Lee 2022); procedimiento docs/04 §1.1 | corte natural en 0,70 por inspección | **u = 0,70** propuesto | **Pendiente** (Magalí) |
+| D6 | c\* = 0,80 | — **sin fuente** | cob. efectiva ~0,80 estable | Decisión operativa | **Pendiente** (autora) |
+| D7 | u de fusión E2 | Sin umbral universal (Broder 1997; Lee 2022); procedimiento docs/04 §1.1 | corte natural en 0,70 por inspección | **u = 0,70** propuesto | **Pendiente** (autora) |
 | D8 | Softmax T=1 como referencia «sin calibrar» | Guo 2017 (T-scaling); Platt 1999 | diseño propio de la comparación | Aceptada como técnica | **Resuelta** (informada) |
 | D9 | Congelar baseline como definitivo | todo lo anterior | depende solo de D7 | Congelar si u≥0,75; rehacer si u=0,70 | **Pendiente** |
 

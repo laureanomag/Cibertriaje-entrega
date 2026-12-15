@@ -2,7 +2,7 @@
 
 Réplica del flujo verificado de ``entrenar_baseline_v2.py`` sobre el dataset
 y la partición preparados en ``models/baseline_v3/`` (Opción A, autorizada
-por Magalí). **No modifica** ``entrenar_baseline.py`` ni
+por la autora). **No modifica** ``entrenar_baseline.py`` ni
 ``entrenar_baseline_v2.py``: la lista de lotes vive en
 ``preparar_dataset_v3.py`` — una ejecución futura de v2 sigue cargando los
 5 lotes históricos.
@@ -66,7 +66,7 @@ from particion_agrupada import particionar_grupos, asignar_particion
 from similitud_textual import vectorizar
 
 SEMILLA = 20261204
-U_E2 = 0.70                       # autorizado por Magalí (sin cambios)
+U_E2 = 0.70                       # autorizado por la autora (sin cambios)
 C_ESTRELLA = 0.80                 # parámetro operativo docs/04 §4.1
 N_SPLITS_OOF = 5
 B_BOOT = 1000
