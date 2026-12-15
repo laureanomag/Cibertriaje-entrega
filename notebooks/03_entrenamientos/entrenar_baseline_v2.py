@@ -1,4 +1,4 @@
-"""Baseline definitivo v2 — con fusión E2 (u = 0,70, autorizada por Magalí).
+"""Baseline definitivo v2 — con fusión E2 (u = 0,70, autorizada por la autora).
 
 Diferencias respecto de baseline_v1 (conservado intacto en
 ``models/baseline_v1/``):
@@ -57,7 +57,7 @@ from fusion_grupos import representantes, pares_similares, \
     componentes_conexas
 
 SEMILLA = bl.SEMILLA              # 20261204
-U_E2 = 0.70                       # autorizado por Magalí
+U_E2 = 0.70                       # autorizado por la autora
 C_ESTRELLA = bl.C_ESTRELLA        # 0.80 — parámetro operativo docs/04
 N_SPLITS_OOF = 5
 B_BOOT = 1000

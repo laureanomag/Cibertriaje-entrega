@@ -5,7 +5,7 @@
 (semilla 20261204) · **Artefactos:** `models/baseline_v2/`
 (`baseline_v1` y `auditoria_baseline` conservados intactos).
 
-**Decisiones autorizadas aplicadas:** fusión E2 `u=0,70` (Magalí);
+**Decisiones autorizadas aplicadas:** fusión E2 `u=0,70` (autora);
 calibración `sigmoid` (ratificada por Brier OOF); τ* estimado por
 estadístico de orden con IC bootstrap; `c*=0,80` (parámetro operativo
 de docs/04, sin fuente — no universal).

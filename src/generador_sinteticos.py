@@ -29,7 +29,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 # ---------------------------------------------------------------------------
-# Vocabularios controlados (propuestas pendientes de aprobación)
+# Vocabularios controlados (docs/02 §6.1; matriz G3 aprobada el 28/11/2026)
 # ---------------------------------------------------------------------------
 
 CATEGORIAS = {
@@ -193,7 +193,7 @@ ESTADO_POR_CATEGORIA = {
 }
 
 # Mecanismo pedido a la víctima — vocabulario operativo transcrito de
-# docs/02 §5.4 (propuesta pendiente de aprobación, G3):
+# docs/02 §5.4 (matriz G3 aprobada el 28/11/2026):
 #   §5.4 ítem 1: «revelar credenciales, códigos o datos (incluido el
 #     número de tarjeta)» → R4
 #   §5.4 ítem 2: «ejecutar una transferencia o un pago, o entregar
@@ -208,7 +208,7 @@ ACCION_SOLICITADA = [
     "accion inducida",          # §5.4 ítem 3 → R4 / evaluar indicios
 ]
 
-# Atributos del reporte — matriz compartida (docs/04 §2.1, G3 propuesta)
+# Atributos del reporte — matriz compartida (docs/04 §2.1, G3 aprobada)
 ATRIBUTOS_COMPARTIDOS = {
     "canal_recepcion": {"correo": 0.40, "teléfono": 0.25, "web": 0.25, "ventanilla": 0.10},
     "sector": {"financiero": 0.20, "salud": 0.20, "educación": 0.20,
@@ -562,7 +562,7 @@ def firmas_objetivo(n_escenarios: int = 300) -> dict:
 
 
 # Mapeo operativo de acción solicitada por categoría (heurística de la
-# matriz propuesta — §5.4 de docs/02; pendiente de aprobación con G3):
+# matriz G3 — §5.4 de docs/02, aprobada el 28/11/2026):
 # R5/R2 no documentan pedido a la víctima en el caso típico.
 _ACCION_POR_CATEGORIA = {
     # R-CONS-2 (docs/07 §6): R3 nunca «revelar datos» (eso es R4); R4
@@ -652,13 +652,12 @@ def verificar_rcons(firma: Firma) -> list:
 
 
 def sortear_firma(rng: random.Random, categoria: str) -> Firma:
-    """Sortea una firma válida de ``categoria`` desde la matriz propuesta.
+    """Sortea una firma válida de ``categoria`` desde la matriz G3.
 
     Muestrea combinaciones de las listas controladas de `docs/02` §6.1 y
-    los subconjuntos por categoría (G3 propuesta — **la matriz sigue
-    pendiente de aprobación**; esta función existe para pruebas del
-    pipeline y para la planificación del lote, no produce datos del
-    estudio). La validación estricta de ``Firma`` es la última palabra:
+    los subconjuntos por categoría (matriz G3, aprobada el 28/11/2026).
+    Esta función existe para pruebas del pipeline y para la
+    planificación del lote; no produce datos del estudio. La validación estricta de ``Firma`` es la última palabra:
     combinaciones rechazadas se reintentan (límite acotado).
     """
     if categoria not in VECTOR_POR_CATEGORIA:
