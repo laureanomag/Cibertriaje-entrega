@@ -26,7 +26,7 @@
 | Distribución de equivalencias ciertas, inciertas y excluidas | Ejecutada (provisional) |
 | Revisión manual de las equivalencias inciertas y de los `ddos` | **Pendiente** |
 | Umbral de casi duplicado para la partición | **Pendiente** |
-| Conjunto manual de evaluación en español | **Retirado** (28/11/2026, por autorización de Magalí; el protocolo deja de ser requisito activo — bitácora, entrada 2026-11-28) |
+| Conjunto manual de evaluación en español | **Retirado** (28/11/2026, por autorización de la autora; el protocolo deja de ser requisito activo — bitácora, entrada 2026-11-28) |
 | Entrenamiento, generación de datos, reetiquetado definitivo | **No realizados**, por diseño |
 
 ## 2. Open-MalSec
@@ -189,12 +189,12 @@
 ## 6. Combinación de fuentes que sigue en pie, según la evidencia
 
 - **Entrenamiento principal:** reportes sintéticos propios en español. **[P]** La auditoría refuerza esta decisión: ninguna fuente aporta texto en español, y Open-MalSec tiene poca diversidad en Accesos e Indisponibilidad.
-- **Open-MalSec:** experimento complementario (M5), solo con las ciertas, partido por `record_family` y usando la representación canónica aprobada (estructurado: `subject + message`; plano: `Input`). **[Actualización 2026-11-28 — propuesta pendiente de aprobación:]** `docs/04` v2 (§5) propone que las equivalencias `cierta` de Open-MalSec sean también el conjunto de evaluación sobre «datos públicos» que exige el anteproyecto, con alcance declarado limitado a los tipos equivalenciados (no desempeño sobre reportes reales ni evaluación completa de las seis clases). El rol M5 sigue vigente como complementario.
-- **VCDB — rol de evaluación revocado el 28/11/2026 por autorización de Magalí.** VCDB no tiene ningún rol activo en la evaluación; queda únicamente como antecedente exploratorio documentado en las §3–§5. (Revoca el rol «solo evaluación bilingüe complementaria» y la forma de informe prevista en §8.1, puntos 4–5.)
+- **Open-MalSec:** experimento complementario (M5), solo con las ciertas, partido por `record_family` y usando la representación canónica aprobada (estructurado: `subject + message`; plano: `Input`). **Actualización (ejecutada el 30/11/2026, `docs/04` §5 y fila D-7):** las equivalencias `cierta` de Open-MalSec son también el conjunto de evaluación sobre «datos públicos» que exige el anteproyecto, con alcance declarado limitado a los tipos equivalenciados (no desempeño sobre reportes reales ni evaluación completa de las seis clases). El rol M5 sigue vigente como complementario.
+- **VCDB — rol de evaluación revocado el 28/11/2026 por autorización de la autora.** VCDB no tiene ningún rol activo en la evaluación; queda únicamente como antecedente exploratorio documentado en las §3–§5. (Revoca el rol «solo evaluación bilingüe complementaria» y la forma de informe prevista en §8.1, puntos 4–5.)
 
 ## 7. Preparación del conjunto manual de evaluación en español — **RETIRADO**
 
-> **Retirado el 28/11/2026 por autorización expresa de Magalí.** El conjunto
+> **Retirado el 28/11/2026 por autorización expresa de la autora.** El conjunto
 > manual deja de ser un requisito metodológico activo; el contenido de esta
 > sección y el protocolo de `docs/03_protocolo_conjunto_manual.md` se conservan
 > solo como antecedente histórico (bitácora, entrada 2026-11-28). Nunca se creó
@@ -232,8 +232,8 @@ Protocolo propuesto **[P]** *(retirado)*. Todavía no se creó ningún archivo n
    - **Los registros originales no se eliminan:** el control de duplicados es una vista calculada sobre los archivos descargados, que no se modifican.
    - **[?]** Falta decidir qué hacer si los registros de un mismo grupo tienen equivalencias distintas entre sí (no se cuantificó). Si todos tienen la misma, la elección del representante no cambia las métricas, porque el modelo solo recibe el texto.
    - **[?]** Este criterio controla duplicados exactos, no casi duplicados (ver 8.3).
-   - **[Actualización 2026-11-28:]** el rol de evaluación de VCDB fue **revocado por autorización de Magalí** (ver §6). Los puntos 4 y 5 se conservan como antecedente de las reglas exploradas; ya no rigen ninguna evaluación.
-6. **El conjunto manual en español — retirado el 28/11/2026 por autorización de Magalí.** El protocolo de `docs/03_protocolo_conjunto_manual.md` y el preliminar de §7 quedan sin efecto como requisitos y se conservan solo como antecedente (bitácora, entrada 2026-11-28).
+   - **[Actualización 2026-11-28:]** el rol de evaluación de VCDB fue **revocado por autorización de la autora** (ver §6). Los puntos 4 y 5 se conservan como antecedente de las reglas exploradas; ya no rigen ninguna evaluación.
+6. **El conjunto manual en español — retirado el 28/11/2026 por autorización de la autora.** El protocolo de `docs/03_protocolo_conjunto_manual.md` y el preliminar de §7 quedan sin efecto como requisitos y se conservan solo como antecedente (bitácora, entrada 2026-11-28).
 
 ### 8.2 Estado de aplicación
 

@@ -186,18 +186,18 @@ una asociación artificial etiqueta↔atributo.
   **no se restringe por categoría**.
 - **`sector`, `perfil_redactor`, `fecha_hora`:** atributos del reporte, desde
   una **matriz de plausibilidad compartida** entre categorías (**aprobada
-  por Magalí el 28/11/2026** — texto completo en §2.1).
+  por la autora el 28/11/2026** — texto completo en §2.1).
 - Consecuencia: un phishing puede vectorizarse por correo y reportarse por
   teléfono; la asociación permitida vive en los **hechos**, los atributos
   del reporte son compartidos y no predictivos por construcción.
 
-### 2.1 Matriz de plausibilidad compartida (G3 — **APROBADA por Magalí el 28/11/2026**)
+### 2.1 Matriz de plausibilidad compartida (G3 — **APROBADA por la autora el 28/11/2026**)
 
 **Elementos aprobados:** atributos compartidos del reporte, sus
 ponderaciones, los valores de `vector` por categoría, la correspondencia
 `usuarios_afectados`↔`alcance` y la política de R6 sin restricción
 artificial. **Queda fuera de la aprobación:** los controles negativos para
-casos R0/pendiente (excluidos por decisión de Magalí — §2.2) y las
+casos R0/pendiente (excluidos por decisión de la autora — §2.2) y las
 verificaciones anti-atajo de §6.5, que siguen **pendientes de ejecución
 experimental** con el lote, sin umbrales de aceptación prefijados. No se
 afirma predictividad nula de ningún atributo.
@@ -301,7 +301,7 @@ generable; los campos usan los valores controlados de `docs/02` §6.1 y los
 roles de §1.1. «Representable» = la firma puede construirse con el
 vocabulario aprobado. Los casos con destino **R0 o pendiente de
 determinación no son clases del reparto** (no llevan `categoria_principal`)
-y, **por decisión de Magalí del 28/11/2026, no se generan como controles
+y, **por decisión de la autora del 28/11/2026, no se generan como controles
 negativos**: quedan fuera del lote etiquetado y solo se registran como
 tipos identificados.
 
@@ -346,7 +346,7 @@ tipos identificados.
   cuyo destino es `pendiente` (sin categoría) o `excluido_R0`, que **no
   forman parte del reparto de las seis clases**. Se registran como tipos
   identificados; **no se generan controles negativos** para ellos
-  (decisión de Magalí, 28/11/2026).
+  (decisión de la autora, 28/11/2026).
 - **Combinaciones contradictorias detectadas:** ninguna irrepresentable;
   la restricción de diseño es que `causa`/`efectos`/`estado_hecho` derivan
   de la firma según §6.1/§6.3 (no libres), lo que impide firmas como
@@ -389,7 +389,7 @@ Correspondencia: R4 25 % · R2 20 % · R1 20 % · R3 15 % · R5 10 % · R6 10 %.
 **en la misma proporción que la distribución objetivo** (no iguales por
 clase). Es la opción propuesta; el reparto igualitario queda como
 alternativa descartada por inconsistente con la distribución del
-anteproyecto — la decisión final es de Magalí.
+anteproyecto — la decisión final es de la autora.
 
 ### 3.2 Volumen — opciones con `val_sub` contabilizado (B1)
 
@@ -531,7 +531,7 @@ Ganancia de C sobre B en test minoritario: **~1 escenario por clase** (7,2 vs 6 
 - **Inestabilidad de τ\*:** se reporta el IC de τ\* por **bootstrap de
   grupos** sobre `val_sub`.
 - **c\* — parámetro operativo:** `c* = 0,80` (hasta ~20 % de
-  derivación a revisión humana) — **aprobado por Magalí el 30/11/2026**.
+  derivación a revisión humana) — **aprobado por la autora el 30/11/2026**.
   Es una **decisión operativa sin fuente**, declarada como tal; no es un
   umbral experimental.
 - **La ficha técnica y la derivación por τ\*** (C4 — reformulada en la
@@ -620,7 +620,7 @@ Separación de roles (cierre v3):
 |---|---|---|---|
 | Sintéticos ES (`grupo_particion`) | train + pool_sel + val_sub + **test** | categoría objetivo por construcción (firma), auditada por muestra P-E — ninguna regla se aplica registro por registro (P-D aprobada) | controlados, no reportes reales |
 | Open-MalSec `cierta` | **evaluación «datos públicos», informe separado** | equivalencia derivada | inglés, plantillas, etiqueta derivada, **5 clases solamente** |
-| VCDB | **sin rol** — rol de evaluación **revocado por Magalí el 28/11/2026** | — | antecedente exploratorio de `docs/01` |
+| VCDB | **sin rol** — rol de evaluación **revocado por la autora el 28/11/2026** | — | antecedente exploratorio de `docs/01` |
 
 ### 5.2 Alcance exacto de lo que OM puede evaluar (C5)
 
@@ -643,7 +643,7 @@ Separación de roles (cierre v3):
   nunca fueron ciertas —los de `cloud-saas` sí confirman aprobación—) **y
   con la reclasificación propuesta de `resource_exhaustion`** (los 5 textos
   describen carga elevada, no degradación observada → incierta por D-A;
-  **pendiente de confirmación de Magalí**).
+  **pendiente de confirmación de la autora**).
 - **Conjunto elegible resultante: 343 registros, 4 clases** (PH 153 · FR 85 ·
   AC 55 · MW 50 · **IN 0 · R6 0**), agrupados en **91 grupos**
   (`(subconjunto, record_family)`, fallback por registro): PH 53 · FR 17 ·
@@ -684,7 +684,7 @@ Separación de roles (cierre v3):
    `estado_hecho` × `vector` × sector × perfil; firma con vocabulario
    controlado (§1.1); unicidad de firmas.
 2. **Herramienta generativa — RESUELTO (28/11/2026):** **Claude Pro**
-   (Anthropic) en modalidad interactiva, decidido por Magalí. El art. 10
+   (Anthropic) en modalidad interactiva, decidido por la autora. El art. 10
    del Reglamento TFI contempla la generación de datasets sintéticos con
    IA ante la indisponibilidad de datos reales por confidencialidad —
    respaldo institucional suficiente, sin consulta adicional obligatoria
@@ -735,7 +735,7 @@ Separación de roles (cierre v3):
 | D-5 | Volumen por opciones A/B/C (180/300/360) con val_sub contabilizado; ninguna suficiente | Roberts et al. 2017; Varma & Simon 2006 | bootstrap de grupos | audit B1 | **Resuelto por ejecución:** opción B = 300 escenarios adoptada (G4) y lote generado |
 | D-6 | Macro-F1 + per-class + IC; en OM macro-F1 sobre 5 clases; informes separados; sin afirmar superioridad | Géron c.3 (métricas); Tan c.3 (evaluación) | `classification_report` | desbalance real; Wilson ilustrativo audit | **Ejecutado 30/11/2026:** informes separados interno/externo con IC por bootstrap de grupos |
 | D-7 | OM `cierta` (con §8.1 + revisión `resource_exhaustion` + exclusión de planos sin `classification`) = evaluación pública limitada | — | `texto_canonico` aprobado | AP-11; `docs/01` §2.4/§8.1 | **Ejecutado 30/11/2026:** evaluación OM sobre los 343 elegibles (4 clases presentes; reclasificación E5 pendiente de confirmación) |
-| D-8 | VCDB **sin rol** en la evaluación | — | — | audit C7 | **Resuelto: rol revocado por Magalí el 28/11/2026** (`docs/01` §6/§8.1) |
+| D-8 | VCDB **sin rol** en la evaluación | — | — | audit C7 | **Resuelto: rol revocado por la autora el 28/11/2026** (`docs/01` §6/§8.1) |
 | D-9 | Calibración: TF-IDF dentro del calibrador, solo `sigmoid`, decisión por Brier OOF en `pool_sel`; `val_sub` de uso único para τ\*; routing con metadata (artefacto E3 completado) | Niculescu-Mizil & Caruana 2005; Varma & Simon 2006 | `CalibratedClassifierCV` + `Pipeline` + `params={'groups':…}` (sklearn 1.9.1, verificado en env) | audit C2/C6 + cierre v3 | **Resuelto 30/11/2026:** `sigmoid` adoptado por mejor Brier OOF en `pool_sel`; `val_sub` usado una sola vez para τ\* (`modelo_svm_lineal_cal.joblib`) |
 | D-10 | Marcadores `.invalid`/`[CBU]` | RFC 2606 | — | `docs/03` §4 (retirado) | **Aplicado:** marcadores operativos en el pipeline del lote (`validaciones_lote`) |
 | D-11 | Criterios operativos P-A…P-E revisados (reconciliados con §5.3/§7.2/§7.3) | `docs/02` §4/§6/§8; Hanley & Lippman-Hand 1983 (por estrato) | — | audit B3/§3 | **Resuelto:** P-A…P-E aprobadas 28/11/2026; `docs/02` congelada `v1.1` |
@@ -748,25 +748,25 @@ Separación de roles (cierre v3):
 
 | # | Pendiente | Estado real | Decisión propuesta / recomendación | Aprobación o consulta | Archivo/sección |
 |---|---|---|---|---|---|
-| G1 | Congelar `docs/02` con propuestas aprobadas | **RESUELTO (28/11/2026):** P-A aprobada (indicio por acción de tercero exige descripción observable concreta); P-D aprobada (capas construcción/regla-normativa/revisión humana; ninguna regla se aplica registro por registro); `docs/02` **congelada como `v1.1`** — SHA-256 `8c37effd…bc4fe32` registrado externamente (bitácora y `docs/06`) | P-A…P-E resueltas; procedimiento ciego de P-E precisado (hoja sin `categoria_intencionada` ni `escenario_id`) | Ya otorgada — no volver a pedir | `docs/02` §12 + encabezado de estado |
-| G2 | Destino de los pedidos de MFA inciertos | **RESUELTO (aprobado 28/11/2026):** sin aprobación no demuestran acceso; no auto-R2 ni auto-R6; actividad anómala confirmada → R6; aprobación fraudulenta con acceso concedido → R2; insuficiente → pendiente | Aplicado en `docs/02` §5.3, §7.2 y §12 | Ya otorgada — no volver a pedir | `docs/02` §5.3, §7.2, §12 |
-| G3 | Matriz de plausibilidad compartida (atributos del reporte) | **RESUELTO (aprobada 28/11/2026):** atributos compartidos, ponderaciones, `vector` multivaluado por categoría, `usuarios_afectados`↔`alcance` y R6 sin restricción — ver §2.1; controles negativos R0/pendiente **excluidos** por decisión — ver §2.2 | Matriz completa en §2.1 + cobertura exhaustiva de §7 en §2.2 (33 escenarios). Verificación anti-atajo §6.5 **pendiente del lote**, sin umbrales prefijados; trazabilidad requisito→evidencia en `docs/06_matriz_trazabilidad.md` | Ya otorgada — no volver a pedir | `docs/04` §2.1–2.2; `docs/06` |
-| G4 | Volumen A/B/C + reparto + tamaño de `val_sub` | **RESUELTO (aprobado 28/11/2026):** B = 300 escenarios, reparto proporcional 75/60/60/45/30/30; particiones corregidas (test 60 · val_sub 60 · pool_sel 180) | Decisión condicionada por recursos/plazo, no suficiencia estadística | Ya otorgada — no volver a pedir | `docs/04` §3.2–3.3 |
-| G5 | Herramienta generativa (modelo, versión, prompts versionados, semillas) | **RESUELTO (28/11/2026):** Claude Pro (modalidad interactiva) como generador principal; contrato reproducible en `docs/07` (prompts versionados, esquema, controles, división de responsabilidades). Respaldo institucional: art. 10 del Reglamento (sin consulta obligatoria al tutor; cita literal pendiente de verificación). Limitación: sin `seed`/`temperature` — reproducibilidad por plan + prompts + hash, no literal. **Ejecución real:** L2–L4.02 por Claude Code (CLI) `claude-opus-5-5`; L5.01 por Devin CLI `swe-2-high` (generador = validador); L1 mixta — ver `docs/06` D-1 | Contrato `docs/07`; pendientes operativos §10 (semilla del lote, identificador del modelo al ejecutar, cita art. 10/11, `u`) | Ya otorgada — no volver a pedir | `docs/07`; `docs/04` §6 ítem 2 |
-| G6 | Vocabulario de roles de la firma (`actor`/`mecanismo`) | **RESUELTO (aprobado 28/11/2026):** modelo completo (6 actores × 5 mecanismos, conjunto de roles multivaluado, combinaciones por categoría, tratamiento de indeterminados, firma canónica `57731b4`). Los refinamientos G6-2/3/4 no se adoptaron: rige la opción (a), que es la implementada | Vocabulario y tabla de combinaciones en §1.1 | Ya otorgada — no volver a pedir | `docs/04` §1.1 |
-| G7 | Tamaño de la muestra P-E y tolerancia de error | **RESUELTO (aprobado 28/11/2026):** n=30, 5 escenarios/categoría, unidad `escenario_id`, un registro por escenario, control exploratorio — sin cota global ni decisiones por clase | Sin extrapolar desacuerdos a la clase; sin conformidad ISO afirmada | Ya otorgada — no volver a pedir | `docs/02` §12 P-E |
+| G1 | Congelar `docs/02` con propuestas aprobadas | **RESUELTO (28/11/2026):** P-A aprobada (indicio por acción de tercero exige descripción observable concreta); P-D aprobada (capas construcción/regla-normativa/revisión humana; ninguna regla se aplica registro por registro); `docs/02` **congelada como `v1.1`** — SHA-256 `8c37effd…bc4fe32` registrado externamente (bitácora y `docs/06`) | P-A…P-E resueltas; procedimiento ciego de P-E precisado (hoja sin `categoria_intencionada` ni `escenario_id`) | Otorgada | `docs/02` §12 + encabezado de estado |
+| G2 | Destino de los pedidos de MFA inciertos | **RESUELTO (aprobado 28/11/2026):** sin aprobación no demuestran acceso; no auto-R2 ni auto-R6; actividad anómala confirmada → R6; aprobación fraudulenta con acceso concedido → R2; insuficiente → pendiente | Aplicado en `docs/02` §5.3, §7.2 y §12 | Otorgada | `docs/02` §5.3, §7.2, §12 |
+| G3 | Matriz de plausibilidad compartida (atributos del reporte) | **RESUELTO (aprobada 28/11/2026):** atributos compartidos, ponderaciones, `vector` multivaluado por categoría, `usuarios_afectados`↔`alcance` y R6 sin restricción — ver §2.1; controles negativos R0/pendiente **excluidos** por decisión — ver §2.2 | Matriz completa en §2.1 + cobertura exhaustiva de §7 en §2.2 (33 escenarios). Verificación anti-atajo §6.5 **pendiente del lote**, sin umbrales prefijados; trazabilidad requisito→evidencia en `docs/06_matriz_trazabilidad.md` | Otorgada | `docs/04` §2.1–2.2; `docs/06` |
+| G4 | Volumen A/B/C + reparto + tamaño de `val_sub` | **RESUELTO (aprobado 28/11/2026):** B = 300 escenarios, reparto proporcional 75/60/60/45/30/30; particiones corregidas (test 60 · val_sub 60 · pool_sel 180) | Decisión condicionada por recursos/plazo, no suficiencia estadística | Otorgada | `docs/04` §3.2–3.3 |
+| G5 | Herramienta generativa (modelo, versión, prompts versionados, semillas) | **RESUELTO (28/11/2026):** Claude Pro (modalidad interactiva) como generador principal; contrato reproducible en `docs/07` (prompts versionados, esquema, controles, división de responsabilidades). Respaldo institucional: art. 10 del Reglamento (sin consulta obligatoria al tutor; cita literal pendiente de verificación). Limitación: sin `seed`/`temperature` — reproducibilidad por plan + prompts + hash, no literal. **Ejecución real:** L2–L4.02 por Claude Code (CLI) `claude-opus-5-5`; L5.01 por Devin CLI `swe-2-high` (generador = validador); L1 mixta — ver `docs/06` D-1 | Contrato `docs/07`; pendientes operativos §10 (semilla del lote, identificador del modelo al ejecutar, cita art. 10/11, `u`) | Otorgada | `docs/07`; `docs/04` §6 ítem 2 |
+| G6 | Vocabulario de roles de la firma (`actor`/`mecanismo`) | **RESUELTO (aprobado 28/11/2026):** modelo completo (6 actores × 5 mecanismos, conjunto de roles multivaluado, combinaciones por categoría, tratamiento de indeterminados, firma canónica `57731b4`). Los refinamientos G6-2/3/4 no se adoptaron: rige la opción (a), que es la implementada | Vocabulario y tabla de combinaciones en §1.1 | Otorgada | `docs/04` §1.1 |
+| G7 | Tamaño de la muestra P-E y tolerancia de error | **RESUELTO (aprobado 28/11/2026):** n=30, 5 escenarios/categoría, unidad `escenario_id`, un registro por escenario, control exploratorio — sin cota global ni decisiones por clase | Sin extrapolar desacuerdos a la clase; sin conformidad ISO afirmada | Otorgada | `docs/02` §12 P-E |
 
 ### 8.2 No bloquea generar; bloquea (o condiciona) el entrenamiento/evaluación
 
 | # | Pendiente | Por qué bloquea | Alternativas viables | Recomendación | Quién resuelve |
 |---|---|---|---|---|---|
-| E1 | `c*` (propuesta 0,80) | τ\* depende de c*; sin c* no hay derivación operativa | 0,80 propuesto; otro valor por presupuesto de derivación | **RESUELTO 30/11/2026:** `c*`=0,80 aprobado por Magalí (decisión operativa, sin fuente; τ\*=0,7787 derivado) | Magalí ✔ |
-| E2 | `u` de fusión/dedup | Se fija inspeccionando la distribución del conjunto generado | Inspeccionar y fijar antes del primer split | **RESUELTO 30/11/2026:** `u`=0,70 autorizado y aplicado antes del split (3 componentes, 6 escenarios; `e2_grupos.json`) | Devin + Magalí ✔ |
+| E1 | `c*` (propuesta 0,80) | τ\* depende de c*; sin c* no hay derivación operativa | 0,80 propuesto; otro valor por presupuesto de derivación | **RESUELTO 30/11/2026:** `c*`=0,80 aprobado por la autora (decisión operativa, sin fuente; τ\*=0,7787 derivado) | Autora ✔ |
+| E2 | `u` de fusión/dedup | Se fija inspeccionando la distribución del conjunto generado | Inspeccionar y fijar antes del primer split | **RESUELTO 30/11/2026:** `u`=0,70 autorizado y aplicado antes del split (3 componentes, 6 escenarios; `e2_grupos.json`) | Devin + autora ✔ |
 | E3 | Script-artefacto del routing de `groups` | **HECHO 28/11/2026** — `tests/test_metadata_routing.py` (4 tests, todos pasan) | — | Artefacto en repo; evidencia: routing activo propaga `groups` al splitter del calibrador; sin routing no propaga (ValueError/None) | Devin ✔ |
 | E4 | Recálculo de similitudes OM con representación vigente | **HECHO 28/11/2026** — recalculado con `texto_canonico` + TF-IDF char 3–5 | — | Resultado: **0 cross-grupo ≥0,8** (máx. ≈0,757; mediana 0,94; 857 intra-grupo ≥0,8); `data/processed/om_auditoria_similitud_v2.csv` | Devin ✔ |
-| E5 | Revisión de `resource_exhaustion` contra D-A | **Revisado 28/11/2026** — los 5 textos describen carga elevada «far above baseline», no degradación observada | Reclasificar a incierta (aplicado en la lista E8) | Reclasificación propuesta; **pendiente de confirmación de Magalí** | Magalí confirma |
-| E6 | Candidatos del informe comparativo | Anteproyecto exige comparar algoritmos | Comparación ejecutada 30/11/2026: **NB multinomial vs `LinearSVC`** sobre TF-IDF (LR quedó como tercer candidato posible, fuera de la comparación principal) | **RESUELTO 30/11/2026:** `svm_lineal` seleccionado por Magalí (macro-F1 OOF 0,9251 vs NB 0,5699) | Magalí ✔ |
-| E7 | T7b: listas de activos críticos por sector | Sin ellas `activo_critico` queda sin contenido operativo | Lista mínima por sector de la matriz de escenarios | Redactar 3–5 activos por sector usado | Magalí + Devin |
+| E5 | Revisión de `resource_exhaustion` contra D-A | **Revisado 28/11/2026** — los 5 textos describen carga elevada «far above baseline», no degradación observada | Reclasificar a incierta (aplicado en la lista E8) | Reclasificación propuesta; **pendiente de confirmación de la autora** | La autora confirma |
+| E6 | Candidatos del informe comparativo | Anteproyecto exige comparar algoritmos | Comparación ejecutada 30/11/2026: **NB multinomial vs `LinearSVC`** sobre TF-IDF (LR quedó como tercer candidato posible, fuera de la comparación principal) | **RESUELTO 30/11/2026:** `svm_lineal` seleccionado por la autora (macro-F1 OOF 0,9251 vs NB 0,5699) | Autora ✔ |
+| E7 | T7b: listas de activos críticos por sector | Sin ellas `activo_critico` queda sin contenido operativo | Lista mínima por sector de la matriz de escenarios | Redactar 3–5 activos por sector usado | Autora + Devin |
 | E8 | Congelar lista OM elegible por `registro_id` | **HECHO 28/11/2026** — `data/processed/om_evaluacion_elegibles_v1.csv` (SHA-256 `39e537ec…cd0f47`) | — | 343 registros / 4 clases / 91 grupos (con `resource_exhaustion`→incierta); variante 348/5 clases si se mantiene cierta | Devin ✔ (reclasificación pendiente de confirmar) |
 
 ### 8.3 Limitaciones declaradas (no se resuelven, se informan)
@@ -777,7 +777,7 @@ Separación de roles (cierre v3):
 - Ninguna opción de volumen permite afirmar superioridad entre modelos.
 - τ\* estimado en `val_sub` se desplaza al reentrenar; cobertura efectiva reportada en test.
 
-**Pendiente de aprobación de Magalí (al 30/11/2026):**
+**Pendiente de aprobación de la autora (al 30/11/2026):**
 E5 (confirmación de reclasificación) y E7 (listas de activos críticos);
 de §7 quedan sin ejercer solo las sub-opciones G6-2/3/4 (no bloqueantes).
 G1, G2, G3, G4, G5, G6 y G7 resueltos el 28/11/2026. Tareas completadas

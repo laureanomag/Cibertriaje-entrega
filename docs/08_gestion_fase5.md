@@ -4,7 +4,7 @@
 > actualizado 03/12/2026 (aplicación web operativa, persistencia,
 > seguridad API, suite vigente).
 > **Antecedente de trabajo:** los pendientes de presupuesto y horas que
-> este documento marcaba como `⚠ pendiente Magalí` quedaron resueltos en
+> este documento marcaba como `⚠ pendiente de la autora` quedaron resueltos en
 > el TFI definitivo (sección 16.4, Tablas 13 y 14), que es la referencia
 > vigente. Este archivo se conserva como evidencia del proceso.
 > Regla: **ninguna cifra de horas ni de dinero está inventada**.
@@ -70,14 +70,14 @@ marco oficial; esta tabla reporta lo que el repositorio evidencia.*
 | # | Riesgo | Probabilidad | Impacto | Mitigación adoptada | Estado / quién resuelve |
 |---|---|---|---|---|---|
 | R-6 | **Generalización a texto real** — dataset 100 % sintético con arquetipos recurrentes | Alta | Alto | Evaluación externa OM aparte (nunca promediada); limitación declarada en informes v3 §8 | **Aceptado** — límite del prototipo académico |
-| R-7 | **Procedencia generativa desviada** — G5 decidió «Claude Pro»; L2–L4.02 se generaron con Claude Code (CLI) `claude-opus-5-5` | Ocurrió | Medio | Declarado por lote en `generacion`, `docs/06` D-1, `docs/05` §1/§5 — transparencia, generador≠validador conservado | **Documentado**; ratificación pendiente Magalí |
-| R-8 | **L5.01 sin validación independiente** — Devin CLI generó y validó el mismo lote | Ocurrió | Medio | Muestra P-E + reanotación humana en curso como control posterior; documentado en `docs/06` D-1 | **Ratificación pendiente Magalí** |
+| R-7 | **Procedencia generativa desviada** — G5 decidió «Claude Pro»; L2–L4.02 se generaron con Claude Code (CLI) `claude-opus-5-5` | Ocurrió | Medio | Declarado por lote en `generacion`, `docs/06` D-1, `docs/05` §1/§5 — transparencia, generador≠validador conservado | **Documentado**; ratificación pendiente de la autora |
+| R-8 | **L5.01 sin validación independiente** — Devin CLI generó y validó el mismo lote | Ocurrió | Medio | Muestra P-E + reanotación humana en curso como control posterior; documentado en `docs/06` D-1 | **Ratificación pendiente de la autora** |
 | R-9 | **Exposición parcial de la muestra P-E** — 10 ítems de L1 discutidos previamente en sesión externa (posibles categorías conversadas) | Ocurrió | Bajo–Medio | Registro metodológico `PE_material_anotacion_180_registro.md`: los 10 no se tratan como independientes de esa exposición (`exposicion_previa = sí` en comparación posterior) | **Contenido** — control documentado |
 | R-10 | **Optimismo de métricas internas** — andamiajes compartidos pueden inflar el test sintético | Media | Medio | Control anti-atajo §6.5 ejecutado (bajo azar); partición por grupos; comparación externa OM muestra el desplazamiento real | **Contenido** — declarado |
 | R-11 | **Test congelado** — ninguna comparación futura posible sobre este test | Cierta | Bajo | Decisión deliberada (evaluación única); cualquier evaluación nueva exige nueva partición/documentación | **Aceptado** |
 | R-12 | **Fichas no persistentes** — cola vive en `session_state` | Cierta | Bajo | **Resuelto 02/12:** fichas/lotes persisten en PostgreSQL; revisión humana persistida con idempotencia | **Cerrado** |
-| R-13 | **Costos de servicios IA** (generación, herramientas agente) — suscripciones pueden exceder lo previsto | Media | Bajo | Tope operativo: todo el runtime es local/OSS; costos de generación se documentan en §3.3 | **Parcial** — cifras pendientes Magalí |
-| R-14 | **Datos de horas/costos no verificables** — riesgo de reportar cifras inventadas | — | Alto (auditoría) | Este documento solo afirma lo trazable; todo lo demás queda `⚠ pendiente Magalí` | **En curso** |
+| R-13 | **Costos de servicios IA** (generación, herramientas agente) — suscripciones pueden exceder lo previsto | Media | Bajo | Tope operativo: todo el runtime es local/OSS; costos de generación se documentan en §3.3 | **Parcial** — cifras pendientes de la autora |
+| R-14 | **Datos de horas/costos no verificables** — riesgo de reportar cifras inventadas | — | Alto (auditoría) | Este documento solo afirma lo trazable; todo lo demás queda `⚠ pendiente de la autora` | **En curso** |
 
 ### 2.3 Riesgos residuales declarados (aceptados por diseño)
 
@@ -143,7 +143,7 @@ verificable (24/10, 22/11, 28/11, 30/11, 01/12, 02/12, 03/12) y el
 detalle sesión por sesión de la bitácora interna de desarrollo (material
 interno, no publicado).
 
-## 4. Pendientes que requieren intervención de Magalí
+## 4. Pendientes que requieren intervención de la autora
 
 | # | Ítem | Qué falta |
 |---|---|---|

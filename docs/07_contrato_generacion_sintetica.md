@@ -12,7 +12,7 @@
 - **Respaldo institucional:** el artículo 10 del Reglamento TFI 2026
   contempla expresamente la generación de datasets sintéticos mediante
   herramientas de IA cuando no se dispone de datos reales por restricciones
-  de confidencialidad (criterio comunicado por Magalí el 28/11/2026).
+  de confidencialidad (criterio comunicado por la autora el 28/11/2026).
   **No existe una autorización individual adicional** — tampoco se exige:
   la consulta al tutor sobre el art. 10 deja de ser un requisito previo.
   **Pendiente documental:** el texto del Reglamento TFI no está en el
@@ -62,7 +62,7 @@ sustituyen `validar_lote` ni la muestra P-E.
   total esperado **~600** (rango 300–900); el número exacto queda fijado
   por el plan y se reporta junto al número de escenarios («variantes
   multiplican registros, no información»).
-- **Sin controles negativos** R0/pendiente (decisión de Magalí, G3 §2.2).
+- **Sin controles negativos** R0/pendiente (decisión de la autora, G3 §2.2).
 
 ## 5. Esquema de salida por registro — procedencia inequívoca de cada campo
 
@@ -292,7 +292,7 @@ parte de `Registro` — ver §10.5).
 
 **PROMPT-02 (v1) — Autocontrol estructurado firma↔texto.** Plantilla fija;
 **autocontrol del propio generador — no es validación independiente**:
-la revisión humana ciega es P-E (Magalí, muestra n=30) y la validación
+la revisión humana ciega es P-E (autora, muestra n=30) y la validación
 estructural la ejecuta Devin (`validar_lote`). La corrección usa el
 criterio de **anti-contradicción** de §6: se detectan incompatibilidades,
 no se deduce la categoría correcta ni se evalúa plausibilidad — eso
@@ -369,7 +369,7 @@ el lote registra la versión usada en `config_generacion`.
 
 | Decisión | Fuente | Alcance |
 |---|---|---|
-| Generación sintética con IA permitida | Reglamento TFI 2026, art. 10 (criterio comunicado por Magalí; cita literal pendiente §10.3) | respaldo institucional |
+| Generación sintética con IA permitida | Reglamento TFI 2026, art. 10 (criterio comunicado por la autora; cita literal pendiente §10.3) | respaldo institucional |
 | «Reportes generados con IA», ambiguos/incompletos, distribución, validación automática+dedup+muestra | Anteproyecto p. 5 (cita literal en `docs/04` §3.1) | requisitos primarios |
 | Reparto y volumen (B=300, 75/60/60/45/30/30) | G4 aprobada; Brown, Cai & DasGupta 2001 (IC n pequeño) | honestidad estadística |
 | Anti-reetiquetado y capas de etiqueta | P-D aprobada `docs/02` §12; Tan et al. cap. 3 (ruido de clase) | integridad del etiquetado |

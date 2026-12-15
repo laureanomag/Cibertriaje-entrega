@@ -3,7 +3,7 @@
 Protocolo docs/04 §5.1-5.3: conjunto elegible congelado
 (`data/processed/om_evaluacion_elegibles_v1.csv`, 343 registros,
 4 clases, 91 grupos — reclasificación `resource_exhaustion`→incierta
-**pendiente de confirmación de Magalí**, declarada). OM solo se
+**pendiente de confirmación de la autora**, declarada). OM solo se
 **transforma**: vectorizador y modelo son los de `baseline_v2`
 (entrenados solo con sintéticos ES); texto canónico por
 `extraccion_openmalsec` (plano→Input; estructurado→subject+message).
@@ -169,7 +169,7 @@ def main():
         "modelo_calibrado": "modelo_svm_lineal_cal.joblib",
         "nota_elegibilidad": ("variante con resource_exhaustion → "
                               "incierta; reclasificación pendiente de "
-                              "confirmación de Magalí"),
+                              "confirmación de la autora"),
         "clases_presentes": PRES,
         "globales": {k: float(v) for k, v in glob.items()},
         "por_clase": por_clase,

@@ -10,8 +10,8 @@ Implementa el procedimiento aprobado de docs/04 §3.3-§4 y docs/05 §3.4:
    ``StratifiedGroupKFold(5)`` — candidatos del anteproyecto:
    ``MultinomialNB`` y ``LinearSVC`` sobre TF-IDF ``char_wb`` 3-5.
 4. τ* en ``val_sub`` (método estadístico de orden, docs/04 §4.1) para el
-   modelo seleccionado — ``c* = 0,80`` es parámetro operativo sin fuente,
-   declarado pendiente de aprobación.
+   modelo seleccionado — ``c* = 0,80`` es parámetro operativo sin fuente
+   bibliográfica (aprobado el 30/11/2026, docs/04 §8.2 E1).
 5. Reentrenamiento del modelo seleccionado con todo el train
    (``pool_sel`` + ``val_sub``) y **evaluación única** en ``test``.
 6. Artefactos en ``models/baseline_v1/`` (gitignored): métricas,
@@ -141,7 +141,7 @@ def main():
     # --- τ* en val_sub con modelo entrenado en pool_sel ------------------
     vs = por_part["val_sub"]
     if elegido == "svm_lineal":
-        # D-9 (docs/04 §7, pendiente de aprobación): LinearSVC no expone
+        # D-9 (docs/04 §7, resuelto el 30/11/2026): LinearSVC no expone
         # probabilidades — para estimar τ* se calibra con sigmoide (cv=3
         # dentro de pool_sel, sin tocar val_sub ni test).
         pipe_cal = construir_pipeline(CalibratedClassifierCV(
@@ -221,8 +221,8 @@ def main():
          "n_val_sub": n, "cobertura_val_sub": float(acept.mean()),
          "accuracy_aceptados_val_sub": float(
              (yhat_vs[acept] == yvs[acept]).mean()),
-         "nota": "c*=0,80 sin fuente — pendiente de aprobación; "
-                 "calibración D-9 pendiente (docs/04 §7)"},
+         "nota": "c*=0,80: parámetro operativo sin fuente bibliográfica "
+                 "(E1, docs/04 §8.2); calibración sigmoide (D-9, docs/04 §7)"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     (SALIDA / "test_metricas.json").write_text(json.dumps(
         {"modelo_seleccionado": elegido, "resultados": resultados_test},

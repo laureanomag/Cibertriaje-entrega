@@ -178,7 +178,7 @@ Metrics SIG, mayo 2026), §6.2.1 «Information security incident triage
    triaje — con la salvedad de que las etiquetas "verdaderas" son
    intención sintética, no adjudicación experta.
 3. **Conexión directa con el pendiente del proyecto**: la
-   reanotación ciega P-E humana (L2–L4.02, pendiente de Magalí) es
+   reanotación ciega P-E humana (L2–L4.02, pendiente de la autora) es
    exactamente la "SME review" que FIRST requiere para N2. Cuando se
    realice, medir desacuerdo experto-etiqueta-sistema completa la
    métrica FIRST de forma legítima.

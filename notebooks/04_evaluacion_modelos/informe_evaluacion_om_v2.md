@@ -26,7 +26,7 @@ Artefacto: `models/evaluacion_om_v2/evaluacion_om.json`
 
 **Conjunto evaluado:** 343 registros / 4 clases presentes (R1 50 · R2 55 · R3 85 · R4 153; R5 y R6 inexistentes en OM elegible) / 91 grupos / 12 subconjuntos. SHA-256 de la lista: `39e537ec…cd0f47` (verificado). Revisión OM: `df041836…` (data/raw/open-malsec).
 
-**Advertencia de elegibilidad (pendiente):** la lista aplica la reclasificación propuesta de `resource_exhaustion` → incierta (E5), **pendiente de confirmación de Magalí**. Si se rechaza, el conjunto sería 348 registros / 5 clases (IN/R5: 5 registros, 1 grupo) — variante documentada, no ejecutada.
+**Advertencia de elegibilidad (pendiente):** la lista aplica la reclasificación propuesta de `resource_exhaustion` → incierta (E5), **pendiente de confirmación de la autora**. Si se rechaza, el conjunto sería 348 registros / 5 clases (IN/R5: 5 registros, 1 grupo) — variante documentada, no ejecutada.
 
 ## 2. Viabilidad
 
